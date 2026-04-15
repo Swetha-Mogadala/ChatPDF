@@ -1,0 +1,7 @@
+[theme]
+base = "light"
+primaryColor = "#5E81AC"              # Elegant blue with a modern feel
+backgroundColor = "#FAFAFA"           # Soft, minimal light background
+secondaryBackgroundColor = "#FFFFFF"  # Crisp white for contrast
+textColor = "#2E3440"                 # Neutral dark gray for readability
+font = "sans serif"                   # Clean and professional font
