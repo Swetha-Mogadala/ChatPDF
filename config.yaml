@@ -1,0 +1,9 @@
+google_api_key: "AIzaSyAXBz6k66HpuYzgD98yNCiB1XkUTmIaQ88"
+langsmith_api_key: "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"
+serpapi_api_key: "e4b3eb7cb3486eaf83ab012b1c9d619603a403fd1ec071c767de9c22cbfb0264"
+index_directory: "faiss_index"
+documents_folder: "documents"
+embedding_model_name: "models/embedding-001"
+chunk_size: 500
+chunk_overlap: 50
+temperature: 0.7
